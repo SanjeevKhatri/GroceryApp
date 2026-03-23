@@ -25,6 +25,21 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6a53d421-7afb-4a6d-9144-bf4ef95d8229"
+      }
+    },
+    "owner": "sanjeevkhatri",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/6a53d421-7afb-4a6d-9144-bf4ef95d8229"
     }
   }
 }
